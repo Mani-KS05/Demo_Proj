@@ -1,3 +1,34 @@
+// Add this import at the top
+import axios from 'axios';
+
+// Replace the handleSubmit function with:
+const handleSubmit = async (e) => {
+    e.preventDefault();
+    const validationErrors = validate();
+    if (Object.keys(validationErrors).length > 0) {
+        setErrors(validationErrors);
+        return;
+    }
+
+    setIsLoading(true);
+    try {
+        const response = await axios.post('http://localhost:5000/api/users/login', {
+            email: formData.email,
+            password: formData.password
+        });
+        
+        localStorage.setItem('isLoggedIn', 'true');
+        localStorage.setItem('userEmail', response.data.user.email);
+        localStorage.setItem('userName', response.data.user.fullName);
+        navigate('/dashboard');
+    } catch (error) {
+        setErrors({ 
+            email: error.response?.data?.message || 'Login failed. Please try again.' 
+        });
+    } finally {
+        setIsLoading(false);
+    }
+};
 import React, { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 

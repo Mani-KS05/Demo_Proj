@@ -90,7 +90,6 @@ function Course() {
           <li><Link to="/login" className="login-nav-link">Login</Link></li>
           <li><Link to="/signup" className="signup-nav-link">Sign Up</Link></li>
         </ul>
-        <Link to="/login" className="login-btn">Login</Link>
       </nav>
 
       <div className="app">
@@ -104,7 +103,7 @@ function Course() {
               <p className="price">
                 {item.price} <span>{item.oldPrice}</span>
               </p>
-              <Link to={`/car/${item.id}`} className="btn btn-view">View Details</Link>
+              <Link to={`/car/${item.id}`} className="btn-view">View Details</Link>
             </div>
           ))}
         </div>

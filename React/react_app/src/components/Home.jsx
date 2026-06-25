@@ -16,7 +16,6 @@ function Home(props) {
           <li><Link to="/login" className="login-nav-link">Login</Link></li>
           <li><Link to="/signup" className="signup-nav-link">Sign Up</Link></li>
         </ul>
-        <button className="login-btn">Login</button>
       </nav>
 
       <div className="hero-section">
