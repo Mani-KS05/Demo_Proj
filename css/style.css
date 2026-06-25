@@ -1,0 +1,54 @@
+html{
+
+    border: 4px solid black;
+}
+
+.test{
+background-color: red;
+display: inline; 
+
+}
+.mani{
+    color: rgb(255, 0, 0);
+}
+.man{
+    color: rgb(239, 136, 10);
+}
+.input{
+    color: rgb(27, 218, 88);
+}
+*{/*universal for overall page designing*/
+    background-color: antiquewhite;
+}
+.center{
+    width: 200px;
+    length: 10000px;
+    display: block;
+  margin-left: auto;
+  margin-right: auto;
+  /* width: 50%; */
+}
+.text{
+    color: rgb(188, 188, 8);
+}
+.container{  /*for flex*/
+    display: flex;
+    gap: 10px;
+}
+.card{
+    background: blue;
+    border: 3px solid white;
+    height: 3px solid white;
+    /* display: flex; */
+    flex: 1;
+}
+
+.containers{  /*for grid*/
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    grid-template-rows: 1fr 1fr;
+    gap: 10px;
+}
+.todocontainer{
+    text-align: center;
+}

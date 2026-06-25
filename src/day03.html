@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo Task</title>
+    <link rel="stylesheet" href="../css/style1.css"/>
+</head>
+<body>
+
+    <div class="container">
+        <div class="todocontainer">
+            <h1>Todo Task</h1>
+        </div>
+
+        <!-- Input Section -->
+        <div class="input-section">
+            <input type="text" 
+                   placeholder="Also type your favorite game" 
+                   class="game-input">
+            <button class="add-btn" onclick="addGame()">+Add</button>
+        </div>
+
+        <!-- Checkbox group -->
+        <div class="checkbox-group" id="gameList">
+            <label><input type="checkbox"> Playing Kabaddi</label>
+            <label><input type="checkbox"> Playing Football</label>
+            <label><input type="checkbox"> Playing Hockey</label>
+        </div>
+
+        <!-- Activity Duration -->
+        <ul>
+            <h2>Mark your activity duration score</h2>
+
+            <li>Day 1 Activity
+                <ol>
+                    <li>3 hr</li>
+                    <li>2 hr</li>
+                </ol>
+            </li>
+
+            <li>Day 2 Activity
+                <ol>
+                    <li>4 hr</li>
+                    <li>3 hr</li>
+                </ol>
+            </li>
+
+            <li>Day 3 Activity
+                <ol>
+                    <li>5 hr</li>
+                    <li>4 hr</li>
+                </ol>
+            </li>
+
+            <li>Day 4 Activity
+                <ol>
+                    <li>6 hr</li>
+                    <li>5 hr</li>
+                </ol>
+            </li>
+        </ul>
+
+        <button>Submit</button>
+    </div>
+
+    <script>
+        function addGame() {
+            let input = document.querySelector(".game-input");
+            let gameName = input.value.trim();
+
+            if (gameName !== "") {
+                let newLabel = document.createElement("label");
+                newLabel.innerHTML = `<input type="checkbox"> Playing ${gameName}`;
+
+                document.getElementById("gameList").appendChild(newLabel);
+
+                input.value = "";
+            } else {
+                alert("Please enter a game name");
+            }
+        }
+    </script>
+
+</body>
+</html>

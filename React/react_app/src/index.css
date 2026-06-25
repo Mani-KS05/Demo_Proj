@@ -1,0 +1,749 @@
+/* Reset and Base Styles */
+body {
+  margin: 0;
+  padding: 0;
+  background: #f5f5f5;
+  font-family: Arial, sans-serif;
+}
+
+/* Navigation */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #232f3e;
+  color: white;
+  padding: 15px 30px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 25px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links li {
+  cursor: pointer;
+  font-size: 18px;
+}
+
+.nav-links li a {
+  color: white;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.nav-links li a:hover {
+  color: orange;
+}
+
+.login-btn {
+  padding: 8px 20px;
+  border: none;
+  background: orange;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+.login-btn:hover {
+  background: darkorange;
+}
+
+/* App */
+.app {
+  text-align: center;
+  padding: 20px;
+}
+
+.app h1 {
+  color: #232f3e;
+  margin: 30px 0;
+  font-size: 2.5rem;
+}
+
+/* Course Container */
+.course-container {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  flex-wrap: wrap;
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Cards */
+.card {
+  width: 250px;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  padding: 15px;
+  background: white;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.card img {
+  width: 100%;
+  height: 250px;
+  object-fit: contain;
+  border-radius: 8px;
+}
+
+.card h3 {
+  font-size: 16px;
+  text-align: left;
+  margin: 12px 0 8px;
+  color: #232f3e;
+  min-height: 45px;
+}
+
+.discount {
+  background: #ff4444;
+  color: white;
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: bold;
+  margin: 5px 0;
+}
+
+.price {
+  font-size: 20px;
+  font-weight: bold;
+  text-align: left;
+  margin: 8px 0;
+}
+
+.price span {
+  font-size: 14px;
+  color: #888;
+  text-decoration: line-through;
+  margin-left: 8px;
+}
+
+/* Button Styles */
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: all 0.3s;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-primary {
+  background: #232f3e;
+  color: white;
+}
+
+.btn-primary:hover {
+  background: #35495e;
+  transform: scale(1.05);
+}
+
+.btn-secondary {
+  background: orange;
+  color: white;
+}
+
+.btn-secondary:hover {
+  background: darkorange;
+  transform: scale(1.05);
+}
+
+.btn-view {
+  background: #232f3e;
+  color: white;
+  padding: 8px 16px;
+  font-size: 14px;
+  width: 100%;
+  text-align: center;
+  margin-top: 10px;
+  border-radius: 5px;
+}
+
+.btn-view:hover {
+  background: #35495e;
+}
+
+.btn-small {
+  padding: 6px 15px;
+  font-size: 14px;
+}
+
+/* Home Page Styles */
+.home-container {
+  min-height: 100vh;
+}
+
+.hero-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 60px 80px;
+  background: linear-gradient(135deg, #232f3e 0%, #2c3e50 100%);
+  color: white;
+  min-height: 70vh;
+}
+
+.hero-content {
+  flex: 1;
+  padding-right: 40px;
+}
+
+.hero-content h1 {
+  font-size: 3.5rem;
+  margin-bottom: 20px;
+  line-height: 1.2;
+}
+
+.hero-content p {
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+  opacity: 0.9;
+}
+
+.hero-image {
+  flex: 1;
+  max-width: 500px;
+  height: auto;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 15px;
+}
+
+/* Categories Section */
+.categories-section {
+  padding: 60px 80px;
+  background: white;
+}
+
+.categories-section h2 {
+  text-align: center;
+  font-size: 2.5rem;
+  color: #232f3e;
+  margin-bottom: 40px;
+}
+
+.categories-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.category-card {
+  background: #f8f9fa;
+  padding: 30px;
+  border-radius: 12px;
+  text-align: center;
+  transition: all 0.3s;
+  border: 1px solid #e9ecef;
+}
+
+.category-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+.category-card h3 {
+  color: #232f3e;
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+}
+
+.category-card p {
+  color: #6c757d;
+  margin-bottom: 15px;
+}
+
+/* NotFound Page */
+.not-found-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f5f5f5 0%, #e0e0e0 100%);
+}
+
+.not-found {
+  text-align: center;
+  padding: 60px;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  max-width: 500px;
+}
+
+.not-found h1 {
+  font-size: 8rem;
+  color: #232f3e;
+  margin: 0;
+  line-height: 1;
+}
+
+.not-found h2 {
+  font-size: 2rem;
+  color: #dc3545;
+  margin: 20px 0;
+}
+
+.not-found p {
+  font-size: 1.1rem;
+  color: #6c757d;
+  margin-bottom: 30px;
+}
+
+.not-found .btn {
+  margin: 5px 10px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .hero-section {
+    flex-direction: column;
+    padding: 40px 20px;
+    text-align: center;
+  }
+  
+  .hero-content {
+    padding-right: 0;
+    margin-bottom: 30px;
+  }
+  
+  .hero-content h1 {
+    font-size: 2.5rem;
+  }
+  
+  .hero-image {
+    max-width: 100%;
+  }
+  
+  .categories-section {
+    padding: 40px 20px;
+  }
+  
+  .navbar {
+    flex-direction: column;
+    gap: 10px;
+    padding: 10px 20px;
+  }
+  
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px 20px;
+  }
+  
+  .card {
+    width: 100%;
+    max-width: 300px;
+  }
+  
+  .hero-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+/* Add these styles to your existing index.css */
+
+/* ===== DODGE AUTH STYLES ===== */
+.dodge-auth {
+  background: linear-gradient(135deg, #0a0a0a 0%, #1a1a2e 50%, #0a0a0a 100%);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.dodge-auth-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  max-width: 1100px;
+  width: 100%;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(20px);
+  border-radius: 30px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.8);
+}
+
+.dodge-auth-card {
+  padding: 50px 40px;
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.dodge-auth-card .auth-logo h1 {
+  color: #ff6b35;
+}
+
+.dodge-auth-card .auth-logo h1 span {
+  color: #ff6b35;
+}
+
+.dodge-btn {
+  background: linear-gradient(135deg, #ff6b35, #e55a2b) !important;
+  box-shadow: 0 4px 20px rgba(255, 107, 53, 0.4);
+}
+
+.dodge-btn:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 30px rgba(255, 107, 53, 0.6);
+}
+
+.dodge-auth-side {
+  background: linear-gradient(135deg, rgba(255, 107, 53, 0.1), rgba(26, 26, 46, 0.5));
+  border-left: 1px solid rgba(255, 107, 53, 0.1);
+}
+
+.dodge-car-showcase {
+  margin-bottom: 30px;
+}
+
+.car-animation {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  font-size: 50px;
+  animation: carRace 3s ease-in-out infinite;
+}
+
+@keyframes carRace {
+  0%, 100% { transform: translateX(-20px) scale(1); }
+  50% { transform: translateX(20px) scale(1.1); }
+}
+
+.car-animation span {
+  display: inline-block;
+  animation: carBounce 2s ease-in-out infinite;
+}
+
+.car-animation span:nth-child(2) { animation-delay: 0.3s; }
+.car-animation span:nth-child(3) { animation-delay: 0.6s; }
+.car-animation span:nth-child(4) { animation-delay: 0.9s; }
+
+@keyframes carBounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-15px); }
+}
+
+/* Dashboard Styles */
+.dodge-dashboard {
+  background: linear-gradient(135deg, #0a0a0a, #1a1a2e);
+  min-height: 100vh;
+}
+
+.dodge-dash-nav {
+  background: linear-gradient(135deg, #1a1a2e, #2a2a4e) !important;
+  border-bottom: 2px solid rgba(255, 107, 53, 0.3);
+}
+
+.dodge-dash-nav .nav-logo span {
+  color: #ff6b35;
+}
+
+.dodge-dash-nav .nav-logo h2 span {
+  color: #ff6b35;
+}
+
+.dodge-logout {
+  background: #ff6b35 !important;
+}
+
+.dodge-logout:hover {
+  background: #e55a2b !important;
+}
+
+.dodge-dash-grid {
+  grid-template-columns: repeat(2, 1fr) !important;
+}
+
+.dodge-stats .stat-item span {
+  color: #ff6b35;
+}
+
+.view-cars-btn {
+  background: linear-gradient(135deg, #ff6b35, #e55a2b);
+  color: white;
+  padding: 12px 25px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.3s;
+}
+
+.view-cars-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(255, 107, 53, 0.4);
+  color: white;
+}
+
+.cars-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 15px;
+}
+
+.car-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 12px;
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: 10px;
+  transition: background 0.3s;
+}
+
+.car-item:hover {
+  background: rgba(255, 107, 53, 0.1);
+}
+
+.car-icon {
+  font-size: 30px;
+}
+
+.car-info {
+  flex: 1;
+}
+
+.car-info h4 {
+  margin: 0;
+  font-size: 15px;
+  color: white;
+}
+
+.car-info p {
+  margin: 2px 0 0;
+  font-size: 13px;
+  color: #ff6b35;
+}
+
+.car-actions {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.car-link {
+  color: #ff6b35;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.car-link:hover {
+  text-decoration: underline;
+}
+
+.remove-car {
+  background: none;
+  border: none;
+  color: #ff4444;
+  cursor: pointer;
+  font-size: 16px;
+  opacity: 0.6;
+  transition: opacity 0.3s;
+}
+
+.remove-car:hover {
+  opacity: 1;
+}
+
+.browse-more-btn {
+  display: block;
+  text-align: center;
+  padding: 10px;
+  background: rgba(255, 107, 53, 0.1);
+  border: 2px dashed rgba(255, 107, 53, 0.3);
+  border-radius: 10px;
+  color: #ff6b35;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.3s;
+}
+
+.browse-more-btn:hover {
+  background: rgba(255, 107, 53, 0.2);
+  border-color: #ff6b35;
+}
+
+.quick-links {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.quick-link {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: 10px;
+  color: white;
+  text-decoration: none;
+  transition: all 0.3s;
+}
+
+.quick-link:hover {
+  background: rgba(255, 107, 53, 0.1);
+  transform: translateX(5px);
+  color: #ff6b35;
+}
+
+.quick-link span {
+  font-size: 24px;
+}
+
+.featured-car {
+  background: linear-gradient(135deg, rgba(255, 107, 53, 0.1), rgba(255, 107, 53, 0.02)) !important;
+  border: 1px solid rgba(255, 107, 53, 0.2);
+}
+
+.featured-content {
+  text-align: center;
+  padding: 10px 0;
+}
+
+.featured-icon {
+  font-size: 60px;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.featured-content h4 {
+  color: white;
+  margin: 5px 0;
+}
+
+.featured-content p {
+  color: #ff6b35;
+  font-weight: 600;
+  margin: 5px 0 15px;
+}
+
+.featured-link {
+  display: inline-block;
+  padding: 8px 25px;
+  background: #ff6b35;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: all 0.3s;
+}
+
+.featured-link:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 20px rgba(255, 107, 53, 0.4);
+  color: white;
+}
+
+/* Navbar Login/Signup Links */
+.login-nav-link {
+  color: #ff6b35 !important;
+  font-weight: 600;
+}
+
+.signup-nav-link {
+  color: #ff6b35 !important;
+  font-weight: 600;
+  background: rgba(255, 107, 53, 0.1);
+  padding: 5px 15px !important;
+  border-radius: 20px;
+}
+
+.signup-nav-link:hover {
+  background: rgba(255, 107, 53, 0.2) !important;
+}
+
+.btn-success {
+  background: #ff6b35 !important;
+  border-color: #ff6b35 !important;
+}
+
+.btn-success:hover {
+  background: #e55a2b !important;
+  border-color: #e55a2b !important;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .dodge-auth-container {
+    grid-template-columns: 1fr;
+    max-width: 500px;
+  }
+  
+  .dodge-auth-side {
+    display: none;
+  }
+  
+  .dodge-dash-grid {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+@media (max-width: 768px) {
+  .dodge-auth-card {
+    padding: 30px 20px;
+  }
+  
+  .car-animation {
+    font-size: 30px;
+  }
+  
+  .car-item {
+    flex-wrap: wrap;
+  }
+  
+  .car-actions {
+    width: 100%;
+    justify-content: flex-end;
+  }
+}
+
+@media (max-width: 480px) {
+  .auth-header h2 {
+    font-size: 24px;
+  }
+  
+  .social-auth {
+    flex-direction: column;
+  }
+  
+  .dodge-dash-nav .nav-content {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
